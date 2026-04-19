@@ -362,7 +362,7 @@ st.sidebar.markdown("---")
 st.sidebar.markdown(
     '<div style="text-align:center; color:rgba(200,200,255,0.4); font-size:0.75rem;">'
     'A PROJECT BY<br><br>'
-    'RAGUL. R<br>ANISHKUMAR. P<br>ROBERTCHRISTOPHER. A</div>',
+    'DINESHKUMAR M<br>DINESHKUMAR P<br>DHINESH K<br> elumalai k</div>',
     unsafe_allow_html=True,
 )
 
