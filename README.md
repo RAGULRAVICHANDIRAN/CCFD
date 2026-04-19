@@ -1,5 +1,5 @@
 # 🛡️ Intelligent Credit Card Fraud Detection Using Ensemble Learning & Deep Learning
-AN PROJECT BY  RAGUL RAVICHANDIRAN and by its team 
+AN PROJECT BY  RAGUL RAVICHANDIRAN 
 A machine learning project for AI&ML 
 
 A comprehensive final-year project that replicates existing ensemble-learning research **and** proposes novel deep-learning and explainability enhancements for identifying fraudulent credit-card transactions.
@@ -218,5 +218,5 @@ cmd varies based on the OS used
 
 ## License
 RAGUL RAVICHANDIRAN
-FINAL YEAR PROJECT (DEPARTMENT OF AI&DS)
+FINAL YEAR PROJECT 
 This project is for academic / educational use.
